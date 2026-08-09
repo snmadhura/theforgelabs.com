@@ -1,0 +1,6 @@
+User-agent: Googlebot-Image
+Disallow: assets/img/profile-1.png
+User-agent: *
+Allow: /
+
+Sitemap: https://theforgelabs.com
